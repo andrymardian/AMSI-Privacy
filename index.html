@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kebijakan Privasi — AMSI 4.2</title>
+  <style>
+    body { font-family: sans-serif; line-height: 1.6; max-width: 720px; margin: 32px auto; padding: 0 20px; color: #222; }
+    h1 { font-size: 1.4rem; color: #1b5e20; margin-bottom: 4px; }
+    h2 { font-size: 1.05rem; color: #1b5e20; margin-top: 22px; border-bottom: 1px solid #eee; padding-bottom: 4px; }
+    .meta { font-size: 0.85rem; color: #666; margin-bottom: 20px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .contact { background: #f1f8e9; padding: 12px 16px; border-radius: 6px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Kebijakan Privasi — AMSI 4.2</h1>
+  <div class="meta">Package: <code>com.aistudio.amsi.mangrove.uxweqd</code> | Diperbarui: Desember 2026</div>
+
+  <p>Kebijakan ini menjelaskan pengelolaan data pada aplikasi <strong>AMSI 4.2 (Aplikasi Identifikasi &amp; Survei Mangrove Indonesia)</strong>.</p>
+
+  <h2>1. Data yang Dikumpulkan</h2>
+  <ul>
+    <li><strong>Kamera &amp; Galeri:</strong> Memotret/memilih spesimen mangrove untuk identifikasi offline (Edge AI), online (Google Gemini API), dan laporan survei (PDF/CSV).</li>
+    <li><strong>Lokasi GPS (Opsional):</strong> Menandai koordinat pesisir pada foto dan laporan lapangan saat fitur diaktifkan.</li>
+    <li><strong>Akun Google (Opsional):</strong> Menyimpan nama, email, foto profil, dan UID (Firebase Auth) untuk sinkronisasi riwayat ke Cloud Firestore serta atribusi <em>Otak Kolektif</em>. Aplikasi tetap dapat dipakai penuh dalam Mode Tamu tanpa login.</li>
+    <li><strong>Data Survei (Opsional):</strong> Hasil identifikasi, zona ekologis, koordinat, dan foto terkompresi disimpan di Cloud Firestore jika Anda menyinkronkan data.</li>
+  </ul>
+
+  <h2>2. Penyimpanan &amp; Keamanan</h2>
+  <ul>
+    <li><strong>Lokal:</strong> Data offline disimpan di perangkat (SQLite/Room). Kunci API Gemini kustom hanya disimpan lokal dan dikecualikan dari <em>Android Auto Backup</em>.</li>
+    <li><strong>Cloud:</strong> Koneksi terenkripsi HTTPS/TLS dan akses Cloud Firestore dibatasi khusus pemilik akun.</li>
+  </ul>
+
+  <h2>3. Layanan Pihak Ketiga</h2>
+  <p>Aplikasi terhubung sesuai fitur yang dipakai ke: <strong>Google Firebase</strong> (Auth &amp; Firestore), <strong>Google Gemini API</strong> (Mode Online), dan <strong>API Biodiversitas Publik / GBIF</strong> (impor katalog manual). Kami <strong>tidak</strong> menjual atau membagikan data Anda untuk iklan.</p>
+
+  <h2>4. Penghapusan Akun &amp; Data</h2>
+  <ul>
+    <li><strong>Di Aplikasi:</strong> Buka menu <em>Privasi &amp; Akun</em> &gt; pilih <strong>"Hapus Akun &amp; Data Cloud"</strong> untuk menghapus permanen profil, riwayat cloud, kontribusi <em>Otak Kolektif</em>, dan akun Firebase Anda.</li>
+    <li><strong>Data Lokal:</strong> Hapus langsung melalui halaman <em>Riwayat</em> atau hapus data aplikasi di pengaturan HP.</li>
+    <li><strong>Via Email:</strong> Ajukan permintaan penghapusan data ke email kontak di bawah.</li>
+  </ul>
+
+  <h2>5. Privasi Anak &amp; Perubahan</h2>
+  <p>Aplikasi ini tidak ditujukan untuk mengumpulkan data anak di bawah 13 tahun. Pembaruan kebijakan akan diumumkan di halaman ini.</p>
+
+  <h2>6. Kontak Pengembang</h2>
+  <div class="contact">
+    <strong>AnZCats Official</strong><br>
+    Email: <a href="mailto:andrymardian@gmail.com">andrymardian@gmail.com</a>
+  </div>
+</body>
+</html>
